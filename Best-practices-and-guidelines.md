@@ -8,8 +8,8 @@ Welcome to the ah-jarvis-frontend wiki!
 │   │   │   ├── index.css
 │   │   ├── scss
 │   │   │   ├── index.scss
-│   ├── components                 // Dump components should go here -> they should be stand-alone components
-│   │   ├── Home                   // All dump components should have their own index.js and index.test.js files
+│   ├── components                 // Dumb components should go here -> they should be stand-alone components
+│   │   ├── Home                   // All dumb components should have their own index.js and index.test.js files
 │   │   │   ├── index.js           // component logic
 │   │   │   ├── index.test.js      // component test
 │   ├── containers                 // Smart components should go here -> should be stand-alones
