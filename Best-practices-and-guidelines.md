@@ -8,23 +8,23 @@ Welcome to the ah-jarvis-frontend wiki!
 │   │   │   ├── index.css
 │   │   ├── scss
 │   │   │   ├── index.scss
-│   ├── components // Dump components should go here -> they should be stand-alone components
-│   │   ├── Home //All dump components should have their own index.js and index.test.js files
-│   │   │   ├── index.js // component logic
-│   │   │   ├── index.test.js // component test
-│   ├── containers //Smart components should go here -> should be stand-alones
-│   │   ├── Signup // Allcontainers should contain the files listed below
-│   │   │   ├── actions.js // To inform reducers that should be changed in the store
-│   │   │   ├── constants.js // To help avoid typos
-│   │   │   ├── index.js // Logic of the container goes here
-│   │   │   ├── index.test.js //Container tests
-│   │   │   ├── reducer.js // Responsible to change store state -> you should never mutate state
+│   ├── components                 // Dump components should go here -> they should be stand-alone components
+│   │   ├── Home                   // All dump components should have their own index.js and index.test.js files
+│   │   │   ├── index.js           // component logic
+│   │   │   ├── index.test.js      // component test
+│   ├── containers                 // Smart components should go here -> should be stand-alones
+│   │   ├── Signup                 // Allcontainers should contain the files listed below
+│   │   │   ├── actions.js         // To inform reducers that should be changed in the store
+│   │   │   ├── constants.js       // To help avoid typos
+│   │   │   ├── index.js           // Logic of the container goes here
+│   │   │   ├── index.test.js      // Container tests
+│   │   │   ├── reducer.js         // Responsible to change store state -> you should never mutate state
 │   ├── store
-│   │   ├── configStore.js //Store configurations
-│   ├── index.test.js // Tests for non-components/non-containers files
+│   │   ├── configStore.js         // Store configurations
+│   ├── index.test.js              // Tests for non-components/non-containers files
 │   ├── index.js
-│   ├── routes.js //All routes should be registered here
-│   └── rootReducer.js //All reducers should be registered here
+│   ├── routes.js                  // All routes should be registered here
+│   └── rootReducer.js             // All reducers should be registered here
 └── 
 
 ```
