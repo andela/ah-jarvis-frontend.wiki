@@ -10,8 +10,8 @@ Welcome to the ah-jarvis-frontend wiki!
 │   │   │   ├── index.scss
 │   ├── components                 // Dumb components should go here -> they should be stand-alone components
 │   │   ├── Home                   // All dumb components should have their own index.js and index.test.js files
-│   │   │   ├── index.js           // component logic
-│   │   │   ├── index.test.js      // component test
+│   │   │   ├── index.js           // Component logic
+│   │   │   ├── index.test.js      // Component test
 │   ├── containers                 // Smart components should go here -> should be stand-alones
 │   │   ├── Signup                 // Allcontainers should contain the files listed below
 │   │   │   ├── actions.js         // To inform reducers that should be changed in the store
