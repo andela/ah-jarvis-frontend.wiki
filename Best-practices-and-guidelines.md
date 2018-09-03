@@ -16,7 +16,7 @@ Welcome to the ah-jarvis-frontend wiki!
 │   │   ├── Signup // Allcontainers should contain the files listed below
 │   │   │   ├── actions.js // To inform reducers that should be changed in the store
 │   │   │   ├── constants.js // To help avoid typos
-│   │   │   ├── index.js // Logic of the compontainer goes here
+│   │   │   ├── index.js // Logic of the container goes here
 │   │   │   ├── index.test.js //Container tests
 │   │   │   ├── reducer.js // Responsible to change store state -> you should never mutate state
 │   ├── store
