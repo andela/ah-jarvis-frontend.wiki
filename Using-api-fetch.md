@@ -10,4 +10,4 @@ api({
    name:"data"
  },
  endpoint:"/users"
-})
+}).then(res=>console.log).catch(console.log)
