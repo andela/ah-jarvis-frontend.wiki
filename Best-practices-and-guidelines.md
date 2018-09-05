@@ -32,7 +32,7 @@ Welcome to the ah-jarvis-frontend wiki!
 
 ### Materialize DOM events example (Dropdown)
 
-```
+```js
 import React, { Component } from 'react'
 import M from 'materialize-css';
 
