@@ -13,12 +13,13 @@ Welcome to the ah-jarvis-frontend wiki!
 │   │   │   ├── index.js           // Component logic
 │   │   │   ├── index.test.js      // Component test
 │   ├── containers                 // Smart components should go here -> should be stand-alones
-│   │   ├── Signup                 // Allcontainers should contain the files listed below
+│   │   ├── Signup                 // All containers should contain the files listed below
 │   │   │   ├── actions.js         // To inform reducers that should be changed in the store
 │   │   │   ├── constants.js       // To help avoid typos
 │   │   │   ├── index.js           // Logic of the container goes here
 │   │   │   ├── index.test.js      // Container tests
 │   │   │   ├── reducer.js         // Responsible to change store state -> you should never mutate state
+│   │   │   ├── validators.js      // All the necessary validations goes here.
 │   ├── store
 │   │   ├── configStore.js         // Store configurations
 │   ├── index.test.js              // Tests for non-components/non-containers files
